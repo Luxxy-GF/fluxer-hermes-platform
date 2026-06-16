@@ -1,0 +1,35 @@
+name: fluxer-platform
+label: Fluxer
+kind: platform
+version: 0.1.0
+description: >
+  Fluxer gateway adapter for Hermes Agent. Connects to Fluxer with the bundled
+  fluxer.py source in this plugin and relays text messages between Fluxer
+  channels/DMs and the Hermes agent.
+author: local
+requires_env:
+  - name: FLUXER_BOT_TOKEN
+    description: "Fluxer bot token"
+    prompt: "Fluxer bot token"
+    password: true
+optional_env:
+  - name: FLUXER_ALLOWED_USERS
+    description: "Comma-separated Fluxer user IDs allowed to talk to the bot"
+    prompt: "Allowed users (comma-separated)"
+    password: false
+  - name: FLUXER_ALLOW_ALL_USERS
+    description: "Allow any Fluxer user to trigger the bot (dev only)"
+    prompt: "Allow all users? (true/false)"
+    password: false
+  - name: FLUXER_HOME_CHANNEL
+    description: "Default Fluxer channel ID for cron / notification delivery"
+    prompt: "Home channel ID"
+    password: false
+  - name: FLUXER_HOME_CHANNEL_NAME
+    description: "Display name for the Fluxer home channel"
+    prompt: "Home channel display name"
+    password: false
+  - name: FLUXER_API_URL
+    description: "Optional Fluxer API base URL for self-hosted instances"
+    prompt: "Fluxer API URL"
+    password: false
